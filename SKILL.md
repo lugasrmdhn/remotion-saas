@@ -7,6 +7,12 @@ version: 4.0.548
 One can build apps with Remotion.  
 It is possible to have a simple form and hook it up to a render, or have a complex video editor.
 
+## House adaptation — how lugas works
+
+- Lugas's live use case is his automation client portal: anything client-facing (deploys, public URLs, client data) goes through lugas first; internal drafts and local builds proceed without asking.
+- Never put client data, API keys or portal credentials in a repo, template or commit.
+- Report briefly in Indonesian: what was built, where it runs, what is still a draft.
+
 ## Choosing a template or a framework
 
 We have several templates for SaaS which can be cloned or used as a reference.
